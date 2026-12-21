@@ -1,7 +1,21 @@
 {
   "nome": "Cesar Draw",
-  "cargo": "Desenvolvedor Back-end Sênior | Agentes de IA, LLMs & Integrações (Java · Python · TypeScript)",
-  "perfil_resumo": "Desenvolvedor Back-end Sênior com quase 20 anos de experiência em Java, Python, TypeScript e PHP, construindo APIs REST, integrações e sistemas de missão crítica para grandes bancos e órgãos públicos (CAIXA, SICOOB, Ministérios), com JPA/Hibernate, Redis e testes unitários e de integração. Hoje focado em agentes de IA em produção: integração com LLMs via API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestração de agentes com LangChain e n8n, fluxos com human-in-the-loop, Agentic UI com Angular e observabilidade com OpenTelemetry. Uso diário de ferramentas de IA no desenvolvimento (Claude, Codex, OpenCode, Antigravity) e prática de Clean Code, Design Patterns e desenvolvimento guiado por BDD.",
+  "cargo": "Arquiteto de Soluções | Agentes de IA, LLMs & Integrações (Java · Python · TypeScript)",
+  "perfil_resumo": "Arquiteto de Soluções com quase 20 anos de experiência em Java, Python, TypeScript e PHP, construindo APIs REST, integrações e sistemas de missão crítica para grandes bancos e órgãos públicos (CAIXA, SICOOB, Ministérios), com JPA/Hibernate, Redis e testes unitários e de integração. Hoje focado em agentes de IA em produção: integração com LLMs via API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestração de agentes com LangChain e n8n, fluxos com human-in-the-loop, Agentic UI com Angular e observabilidade com OpenTelemetry. Uso diário de ferramentas de IA no desenvolvimento (Claude, Codex, OpenCode, Antigravity) e prática de Clean Code, Design Patterns e desenvolvimento guiado por BDD.",
+  "perfis": {
+    "arquiteto_solucoes": {
+      "document_title": "Cesar Draw - Arquiteto de Soluções & IA",
+      "badge": "SOLUTIONS ARCHITECT • ATIVO",
+      "cargo": "Arquiteto de Soluções | Agentes de IA, LLMs & Integrações (Java · Python · TypeScript)",
+      "perfil_resumo": "Arquiteto de Soluções com quase 20 anos de experiência em Java, Python, TypeScript e PHP, construindo APIs REST, integrações e sistemas de missão crítica para grandes bancos e órgãos públicos (CAIXA, SICOOB, Ministérios), com JPA/Hibernate, Redis e testes unitários e de integração. Hoje focado em agentes de IA em produção: integração com LLMs via API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestração de agentes com LangChain e n8n, fluxos com human-in-the-loop, Agentic UI com Angular e observabilidade com OpenTelemetry. Uso diário de ferramentas de IA no desenvolvimento (Claude, Codex, OpenCode, Antigravity) e prática de Clean Code, Design Patterns e desenvolvimento guiado por BDD."
+    },
+    "desenvolvedor_senior": {
+      "document_title": "Cesar Draw - Desenvolvedor Back-end Sênior",
+      "badge": "BACK-END DEVELOPER • ATIVO",
+      "cargo": "Desenvolvedor Back-end Sênior | Agentes de IA, LLMs & Integrações (Java · Python · TypeScript)",
+      "perfil_resumo": "Desenvolvedor Back-end Sênior com quase 20 anos de experiência em Java, Python, TypeScript e PHP, construindo APIs REST, integrações e sistemas de missão crítica para grandes bancos e órgãos públicos (CAIXA, SICOOB, Ministérios), com JPA/Hibernate, Redis e testes unitários e de integração. Hoje focado em agentes de IA em produção: integração com LLMs via API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestração de agentes com LangChain e n8n, fluxos com human-in-the-loop, Agentic UI com Angular e observabilidade com OpenTelemetry. Uso diário de ferramentas de IA no desenvolvimento (Claude, Codex, OpenCode, Antigravity) e prática de Clean Code, Design Patterns e desenvolvimento guiado por BDD."
+    }
+  },
   "secoes_titulo": {
     "experiencias": "Experiência Profissional",
     "arquivados_header": "Experiências Anteriores em Engenharia de Software",
@@ -15,8 +29,8 @@
     "email": "cesardraw@gmail.com",
     "telefone": "+55 61 98172-6967 | +55 61 98170-1243",
     "modalidade": "(Remoto)",
-    "linkedin_label": "linkedin.com/in/antônio-césar-draw-192a4b38",
-    "linkedin_url": "https://www.linkedin.com/in/antônio-césar-draw-192a4b38"
+    "linkedin_label": "linkedin.com/in/c%C3%A9sar-draw-192a4b38",
+    "linkedin_url": "https://www.linkedin.com/in/c%C3%A9sar-draw-192a4b38"
   },
   "experiencias": [
     {
