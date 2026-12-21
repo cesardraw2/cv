@@ -6,6 +6,7 @@
       "profile": "Versão do currículo",
       "architect": "Arquiteto de Soluções",
       "developer": "Desenvolvedor Fullstack Sênior",
+      "backend": "Desenvolvedor Backend Sênior",
       "print": "📄 Exportar PDF",
       "darkMode": "🌙 Modo Escuro",
       "lightMode": "☀️ Modo Claro",
@@ -41,6 +42,7 @@
       "profile": "Versión del currículum",
       "architect": "Arquitecto de Soluciones",
       "developer": "Desarrollador Fullstack Sénior",
+      "backend": "Desarrollador Backend Sénior",
       "print": "📄 Exportar PDF",
       "darkMode": "🌙 Modo oscuro",
       "lightMode": "☀️ Modo claro",
@@ -69,13 +71,19 @@
           "document_title": "Cesar Draw - Arquitecto de Soluciones e IA",
           "badge": "ARQUITECTO DE SOLUCIONES • ACTIVO",
           "cargo": "Arquitecto de Soluciones | Agentes de IA, LLMs e Integraciones (Java · Python · TypeScript)",
-          "perfil_resumo": "Arquitecto de Soluciones con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios), con JPA/Hibernate, Redis y pruebas unitarias y de integración. También tengo experiencia con Angular y desarrollo de Agentic UI. Actualmente enfocado en agentes de IA en producción: integración con LLMs mediante API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestación con LangChain y n8n, flujos human-in-the-loop, Agentic UI con Angular y observabilidad con OpenTelemetry. Uso diario de herramientas de IA para el desarrollo (Claude, Codex, OpenCode, Antigravity) y práctica de Clean Code, patrones de diseño y desarrollo guiado por BDD."
+          "perfil_resumo": "Arquitecto de Soluciones con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios), con JPA/Hibernate, Redis y pruebas unitarias y de integración. También tengo experiencia con Angular y desarrollo de Agentic UI. He trabajado con mensajería MQ en entornos bancarios, CI/CD con Azure DevOps (CAIXA), GitLab y GitHub, Jenkins en Poliedro, SonarQube, seguridad de APIs y aplicaciones, y optimización del rendimiento. Actualmente enfocado en agentes de IA en producción: integración con LLMs mediante API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestación con LangChain y n8n, flujos human-in-the-loop, Agentic UI con Angular y observabilidad con OpenTelemetry. Uso diario de herramientas de IA para el desarrollo (Claude, Codex, OpenCode, Antigravity) y práctica de Clean Code, patrones de diseño y desarrollo guiado por BDD."
         },
         "desenvolvedor_senior": {
           "document_title": "Cesar Draw - Desarrollador Fullstack Sénior",
           "badge": "DESARROLLADOR FULLSTACK • ACTIVO",
           "cargo": "Desarrollador Fullstack Sénior | Agentes de IA, LLMs e Integraciones (Java · Python · TypeScript)",
-          "perfil_resumo": "Desarrollador Fullstack Sénior con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios), con JPA/Hibernate, Redis y pruebas unitarias y de integración. También tengo experiencia con Angular y desarrollo de Agentic UI. Actualmente enfocado en agentes de IA en producción: integración con LLMs mediante API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestación con LangChain y n8n, flujos human-in-the-loop, Agentic UI con Angular y observabilidad con OpenTelemetry. Uso diario de herramientas de IA para el desarrollo (Claude, Codex, OpenCode, Antigravity) y práctica de Clean Code, patrones de diseño y desarrollo guiado por BDD."
+          "perfil_resumo": "Desarrollador Fullstack Sénior con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios), con JPA/Hibernate, Redis y pruebas unitarias y de integración. También tengo experiencia con Angular y desarrollo de Agentic UI. He trabajado con mensajería MQ en entornos bancarios, CI/CD con Azure DevOps (CAIXA), GitLab y GitHub, Jenkins en Poliedro, SonarQube, seguridad de APIs y aplicaciones, y optimización del rendimiento. Actualmente enfocado en agentes de IA en producción: integración con LLMs mediante API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestación con LangChain y n8n, flujos human-in-the-loop, Agentic UI con Angular y observabilidad con OpenTelemetry. Uso diario de herramientas de IA para el desarrollo (Claude, Codex, OpenCode, Antigravity) y práctica de Clean Code, patrones de diseño y desarrollo guiado por BDD."
+        },
+        "desenvolvedor_backend_senior": {
+          "document_title": "Cesar Draw - Desarrollador Backend Sénior",
+          "badge": "DESARROLLADOR BACKEND • ACTIVO",
+          "cargo": "Desarrollador Backend Sénior | Java, APIs Corporativas y Microservicios",
+          "perfil_resumo": "Desarrollador Backend Sénior con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs corporativas y REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios). Experiencia con Spring Boot, JPA/Hibernate, microservicios, mensajería MQ en entornos bancarios, bases de datos SQL y NoSQL, seguridad de APIs y aplicaciones, rendimiento y calidad con SonarQube. Experiencia en CI/CD con Azure DevOps en CAIXA, GitLab y GitHub; Jenkins en Poliedro. Uso SonarQube desde proyectos para los ministerios de Salud y Turismo y en los empleos posteriores. Como proyecto personal, desarrollé más de 10 plugins para IntelliJ con Kotlin. También tengo experiencia con Angular y Agentic UI, además de trabajar actualmente con agentes de IA, LLMs, MCP, RAG y OpenTelemetry."
         }
       },
       "secoes_titulo": {
@@ -95,7 +103,7 @@
         },
         {
           "cargo_ocupado": "Especialista en Desarrollo de Sistemas",
-          "tag_tech": "Java, JPA/Hibernate, APIs REST, pruebas unitarias y de integración, Angular 14+, PHP, Docker, Ansible, modelado BPMN, procesos ETL y sistemas de misión crítica.",
+          "tag_tech": "Java, JPA/Hibernate, APIs REST, MQ, pruebas unitarias y de integración, Angular 14+, PHP, Docker, Ansible, modelado BPMN, procesos ETL y sistemas de misión crítica.",
           "descricao": "Desarrollo y especificación técnica de sistemas de misión crítica en el ecosistema Java, con front-end Angular 14+, para una cooperativa financiera en un entorno de alta confiabilidad. Procesos estructurados en BPMN y entregas en ciclos ágiles hasta producción."
         },
         {
@@ -106,13 +114,13 @@
         },
         {
           "cargo_ocupado": "Arquitecto de Soluciones Sénior",
-          "tag_tech": "Java, JPA/Hibernate, pruebas unitarias y de integración, PHP, sistemas SINEB y SIGPD, DevOps y cumplimiento normativo.",
-          "descricao": "Responsable de la gobernanza técnica, el cumplimiento normativo y la arquitectura de sistemas bancarios estratégicos de Caixa Econômica Federal, apoyando decisiones técnicas y la evolución segura de aplicaciones en producción."
+          "tag_tech": "Java, JPA/Hibernate, pruebas unitarias y de integración, PHP, sistemas SINEB y SIGPD, Azure DevOps, CI/CD, DevOps y cumplimiento normativo.",
+          "descricao": "Responsable de la gobernanza técnica, el cumplimiento normativo y la arquitectura de sistemas bancarios estratégicos de Caixa Econômica Federal, apoyando decisiones técnicas y la evolución segura de aplicaciones en producción. También trabajé con Azure DevOps y pipelines de CI/CD."
         },
         {
           "cargo_ocupado": "Arquitecto de Soluciones Sénior",
-          "tag_tech": "Java, JPA/Hibernate, APIs REST, pruebas unitarias y de integración, API Gateway, OpenAPI/Swagger, Docker, Ansible y microservicios.",
-          "descricao": "Implementación de una capa API Gateway con contratos OpenAPI/Swagger, garantizando integridad transaccional, estandarización y versionado de APIs, además de una orquestación eficiente de microservicios."
+          "tag_tech": "Java, JPA/Hibernate, APIs REST corporativas, MQ, pruebas unitarias y de integración, API Gateway, OpenAPI/Swagger, Docker, Ansible y microservicios.",
+          "descricao": "Implementación de una capa API Gateway con contratos OpenAPI/Swagger, garantizando integridad transaccional, estandarización y versionado de APIs, además de una orquestación eficiente de microservicios. Trabajé con APIs corporativas, seguridad de APIs y aplicaciones, y optimización del rendimiento."
         }
       ],
       "arquivados": [
@@ -123,8 +131,8 @@
         },
         {
           "info": "Desarrollador Sénior / DevOps (2014 - 2018)",
-          "stack": "Java, JPA/Hibernate, PHP, Redis, TypeScript, Node, Angular, SQL Server, Oracle, pruebas unitarias y de integración, Docker y ShellScript.",
-          "desc": "Mantenimiento, evolución y automatización de 29 sistemas simultáneos para ministerios federales (MS, MTur, MDIC y MCTIC), basados en buses de integración. En el Ministerio de Turismo, uso de Redis para caché en aplicaciones PHP."
+          "stack": "Java, JPA/Hibernate, PHP, Redis, TypeScript, Node, Angular, SQL Server, Oracle, SonarQube, CI/CD, pruebas unitarias y de integración, Docker y ShellScript.",
+          "desc": "Mantenimiento, evolución y automatización de 29 sistemas simultáneos para ministerios federales (MS, MTur, MDIC y MCTIC), basados en buses de integración. Uso de SonarQube en los proyectos y, en el Ministerio de Turismo, Redis para caché en aplicaciones PHP."
         },
         {
           "info": "Desarrollador Sénior (2012 - 2014)",
@@ -133,7 +141,7 @@
         },
         {
           "info": "Desarrollador Sénior (2007 - 2012)",
-          "stack": "PHP, PostgreSQL, JavaScript y ActionScript (Flash / Flex / Adobe Air).",
+          "stack": "PHP, PostgreSQL, JavaScript, ActionScript (Flash / Flex / Adobe Air), Jenkins y CI/CD.",
           "desc": "Desarrollo de software transaccional web y autónomo para MEC, FNDE, INSS y DATAPREV."
         },
         {
@@ -144,9 +152,12 @@
       ],
       "competencias": [
         "JAVA / SPRING BOOT",
+        "KOTLIN (PROYECTO PERSONAL: MÁS DE 10 PLUGINS PARA INTELLIJ)",
         "JPA / HIBERNATE",
         "PYTHON / TYPESCRIPT / NODE",
         "APIs REST (VERSIONADO, OPENAPI)",
+        "APIs CORPORATIVAS / SEGURIDAD / RENDIMIENTO",
+        "MICROSERVICIOS / MQ",
         "PRUEBAS UNITARIAS Y DE INTEGRACIÓN",
         "AGENTES DE IA / LLMs",
         "TOOL / FUNCTION CALLING",
@@ -159,6 +170,8 @@
         "POSTGRESQL / ORACLE / SQL SERVER",
         "REDIS / MONGODB (NoSQL)",
         "DOCKER / ANSIBLE",
+        "CI/CD (AZURE DEVOPS, GITLAB, GITHUB, JENKINS)",
+        "SONARQUBE",
         "CLEAN CODE / PATRONES DE DISEÑO",
         "BDD / BPMN / DMN",
         "GIT / REVISIÓN DE CÓDIGO / SCRUM",
@@ -201,6 +214,7 @@
       "profile": "Resume version",
       "architect": "Solutions Architect",
       "developer": "Senior Full-Stack Developer",
+      "backend": "Senior Back-End Developer",
       "print": "📄 Export PDF",
       "darkMode": "🌙 Dark Mode",
       "lightMode": "☀️ Light Mode",
@@ -229,13 +243,19 @@
           "document_title": "Cesar Draw - Solutions Architect & AI",
           "badge": "SOLUTIONS ARCHITECT • ACTIVE",
           "cargo": "Solutions Architect | AI Agents, LLMs & Integrations (Java · Python · TypeScript)",
-          "perfil_resumo": "Solutions Architect with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries), using JPA/Hibernate, Redis, and unit and integration testing. I also have experience with Angular and Agentic UI development. Currently focused on production AI agents: LLM API integration, tool/function calling, MCP (Model Context Protocol) servers, RAG, agent orchestration with LangChain and n8n, human-in-the-loop workflows, Agentic UI with Angular, and OpenTelemetry observability. Daily use of AI development tools (Claude, Codex, OpenCode, Antigravity) and a commitment to Clean Code, design patterns, and BDD-driven development."
+          "perfil_resumo": "Solutions Architect with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries), using JPA/Hibernate, Redis, and unit and integration testing. I also have experience with Angular and Agentic UI development. I have worked with MQ messaging in banking environments, CI/CD with Azure DevOps (CAIXA), GitLab, and GitHub, Jenkins at Poliedro, SonarQube, API and application security, and performance optimization. Currently focused on production AI agents: LLM API integration, tool/function calling, MCP (Model Context Protocol) servers, RAG, agent orchestration with LangChain and n8n, human-in-the-loop workflows, Agentic UI with Angular, and OpenTelemetry observability. Daily use of AI development tools (Claude, Codex, OpenCode, Antigravity) and a commitment to Clean Code, design patterns, and BDD-driven development."
         },
         "desenvolvedor_senior": {
           "document_title": "Cesar Draw - Senior Full-Stack Developer",
           "badge": "FULL-STACK DEVELOPER • ACTIVE",
           "cargo": "Senior Full-Stack Developer | AI Agents, LLMs & Integrations (Java · Python · TypeScript)",
-          "perfil_resumo": "Senior Full-Stack Developer with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries), using JPA/Hibernate, Redis, and unit and integration testing. I also have experience with Angular and Agentic UI development. Currently focused on production AI agents: LLM API integration, tool/function calling, MCP (Model Context Protocol) servers, RAG, agent orchestration with LangChain and n8n, human-in-the-loop workflows, Agentic UI with Angular, and OpenTelemetry observability. Daily use of AI development tools (Claude, Codex, OpenCode, Antigravity) and a commitment to Clean Code, design patterns, and BDD-driven development."
+          "perfil_resumo": "Senior Full-Stack Developer with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries), using JPA/Hibernate, Redis, and unit and integration testing. I also have experience with Angular and Agentic UI development. I have worked with MQ messaging in banking environments, CI/CD with Azure DevOps (CAIXA), GitLab, and GitHub, Jenkins at Poliedro, SonarQube, API and application security, and performance optimization. Currently focused on production AI agents: LLM API integration, tool/function calling, MCP (Model Context Protocol) servers, RAG, agent orchestration with LangChain and n8n, human-in-the-loop workflows, Agentic UI with Angular, and OpenTelemetry observability. Daily use of AI development tools (Claude, Codex, OpenCode, Antigravity) and a commitment to Clean Code, design patterns, and BDD-driven development."
+        },
+        "desenvolvedor_backend_senior": {
+          "document_title": "Cesar Draw - Senior Back-End Developer",
+          "badge": "BACK-END DEVELOPER • ACTIVE",
+          "cargo": "Senior Back-End Developer | Java, Enterprise APIs & Microservices",
+          "perfil_resumo": "Senior Back-End Developer with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building enterprise and REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries). Experienced with Spring Boot, JPA/Hibernate, microservices, MQ messaging in banking environments, SQL and NoSQL databases, API and application security, performance, and quality with SonarQube. CI/CD experience with Azure DevOps at CAIXA, GitLab, and GitHub; Jenkins at Poliedro. Used SonarQube starting with projects for the Ministries of Health and Tourism and in subsequent roles. As a personal project, developed more than 10 IntelliJ plugins using Kotlin. Also experienced with Angular and Agentic UI, and currently working with AI agents, LLMs, MCP, RAG, and OpenTelemetry."
         }
       },
       "secoes_titulo": {
@@ -255,7 +275,7 @@
         },
         {
           "cargo_ocupado": "Systems Development Specialist",
-          "tag_tech": "Java, JPA/Hibernate, REST APIs, unit and integration testing, Angular 14+, PHP, Docker, Ansible, BPMN modeling, ETL processes, and mission-critical systems.",
+          "tag_tech": "Java, JPA/Hibernate, REST APIs, MQ, unit and integration testing, Angular 14+, PHP, Docker, Ansible, BPMN modeling, ETL processes, and mission-critical systems.",
           "descricao": "Developed and technically specified mission-critical Java systems with an Angular 14+ front end for a financial cooperative in a high-reliability environment. Worked with BPMN-structured processes and agile delivery cycles through production."
         },
         {
@@ -266,13 +286,13 @@
         },
         {
           "cargo_ocupado": "Senior Solutions Architect",
-          "tag_tech": "Java, JPA/Hibernate, unit and integration testing, PHP, SINEB and SIGPD systems, DevOps, and regulatory compliance.",
-          "descricao": "Led technical governance, compliance, and architecture for Caixa Econômica Federal's strategic banking systems, supporting technical decisions and the secure evolution of production applications."
+          "tag_tech": "Java, JPA/Hibernate, unit and integration testing, PHP, SINEB and SIGPD systems, Azure DevOps, CI/CD, DevOps, and regulatory compliance.",
+          "descricao": "Led technical governance, compliance, and architecture for Caixa Econômica Federal's strategic banking systems, supporting technical decisions and the secure evolution of production applications. Also worked with Azure DevOps and CI/CD pipelines."
         },
         {
           "cargo_ocupado": "Senior Solutions Architect",
-          "tag_tech": "Java, JPA/Hibernate, REST APIs, unit and integration testing, API Gateway, OpenAPI/Swagger, Docker, Ansible, and microservices.",
-          "descricao": "Implemented an API Gateway layer with OpenAPI/Swagger contracts, ensuring transactional integrity, API standardization and versioning, and efficient microservice orchestration."
+          "tag_tech": "Java, JPA/Hibernate, enterprise REST APIs, MQ, unit and integration testing, API Gateway, OpenAPI/Swagger, Docker, Ansible, and microservices.",
+          "descricao": "Implemented an API Gateway layer with OpenAPI/Swagger contracts, ensuring transactional integrity, API standardization and versioning, and efficient microservice orchestration. Worked with enterprise APIs, API and application security, and performance optimization."
         }
       ],
       "arquivados": [
@@ -283,8 +303,8 @@
         },
         {
           "info": "Senior Developer / DevOps (2014 - 2018)",
-          "stack": "Java, JPA/Hibernate, PHP, Redis, TypeScript, Node, Angular, SQL Server, Oracle, unit and integration testing, Docker, and ShellScript.",
-          "desc": "Maintained, enhanced, and automated 29 concurrent systems for federal ministries (MS, MTur, MDIC, and MCTIC) based on integration buses. Used Redis for caching in PHP applications at the Ministry of Tourism."
+          "stack": "Java, JPA/Hibernate, PHP, Redis, TypeScript, Node, Angular, SQL Server, Oracle, SonarQube, CI/CD, unit and integration testing, Docker, and ShellScript.",
+          "desc": "Maintained, enhanced, and automated 29 concurrent systems for federal ministries (MS, MTur, MDIC, and MCTIC) based on integration buses. Used SonarQube across projects and Redis for caching in PHP applications at the Ministry of Tourism."
         },
         {
           "info": "Senior Developer (2012 - 2014)",
@@ -293,7 +313,7 @@
         },
         {
           "info": "Senior Developer (2007 - 2012)",
-          "stack": "PHP, PostgreSQL, JavaScript, and ActionScript (Flash / Flex / Adobe Air).",
+          "stack": "PHP, PostgreSQL, JavaScript, ActionScript (Flash / Flex / Adobe Air), Jenkins, and CI/CD.",
           "desc": "Developed transactional web and standalone software for MEC, FNDE, INSS, and DATAPREV."
         },
         {
@@ -304,9 +324,12 @@
       ],
       "competencias": [
         "JAVA / SPRING BOOT",
+        "KOTLIN (PERSONAL PROJECT: 10+ INTELLIJ PLUGINS)",
         "JPA / HIBERNATE",
         "PYTHON / TYPESCRIPT / NODE",
         "REST APIs (VERSIONING, OPENAPI)",
+        "ENTERPRISE APIs / SECURITY / PERFORMANCE",
+        "MICROSERVICES / MQ",
         "UNIT AND INTEGRATION TESTING",
         "AI AGENTS / LLMs",
         "TOOL / FUNCTION CALLING",
@@ -319,6 +342,8 @@
         "POSTGRESQL / ORACLE / SQL SERVER",
         "REDIS / MONGODB (NoSQL)",
         "DOCKER / ANSIBLE",
+        "CI/CD (AZURE DEVOPS, GITLAB, GITHUB, JENKINS)",
+        "SONARQUBE",
         "CLEAN CODE / DESIGN PATTERNS",
         "BDD / BPMN / DMN",
         "GIT / CODE REVIEW / SCRUM",
