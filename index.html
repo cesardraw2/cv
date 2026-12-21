@@ -162,10 +162,17 @@
 </head>
 <body class="dark-mode antialiased min-h-screen py-6 px-4 sm:px-6 lg:px-8 selection:bg-emerald-500 selection:text-black">
 
-    <div class="max-w-5xl mx-auto mb-4 flex justify-between items-center gap-3 no-print">
+    <div class="max-w-5xl mx-auto mb-4 flex flex-wrap justify-between items-center gap-3 no-print">
         <button id="themeBtn" onclick="toggleTheme()" class="text-xs font-semibold px-4 py-2 rounded-xl border transition-all duration-300 cursor-pointer theme-btn">
             <span id="themeLabel">🌙 Modo Escuro</span>
         </button>
+        <label for="profileSelect" class="flex items-center gap-2 text-xs font-semibold">
+            Versão do currículo:
+            <select id="profileSelect" onchange="selectProfile(this.value)" class="rounded-xl border border-emerald-500/40 bg-slate-800 px-3 py-2 text-white">
+                <option value="arquiteto_solucoes">Arquiteto de Soluções</option>
+                <option value="desenvolvedor_senior">Desenvolvedor Back-end Sênior</option>
+            </select>
+        </label>
         <button onclick="window.print()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-4 py-2 rounded-xl shadow-md transition-all duration-300 flex items-center gap-2">
             <span>📄 Exportar PDF</span>
         </button>
@@ -180,7 +187,7 @@
                 <div class="space-y-3 flex-1 min-w-0">
                     <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono tracking-wider no-print">
                         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-                        SOLUTIONS ARCHITECT • ATIVO
+                        <span id="roleBadge">SOLUTIONS ARCHITECT • ATIVO</span>
                     </div>
                     <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight font-mono head-name transition-colors break-words" id="fullName">
                         Carregando...
@@ -330,12 +337,23 @@
             window.addEventListener('beforeprint', finish, { once: true });
         }
 
+        function selectProfile(profileId) {
+            const profile = cvData.perfis?.[profileId];
+            if (!profile) {
+                throw new Error(`Perfil de currículo não encontrado: ${profileId}`);
+            }
+
+            typeText(document.getElementById('roleTitle'), profile.cargo);
+            document.getElementById('profileSummary').textContent = profile.perfil_resumo;
+            document.getElementById('roleBadge').textContent = profile.badge;
+            document.title = profile.document_title;
+        }
+
         // Preencher página com dados
         function populatePage() {
             // Header
             document.getElementById('fullName').textContent = cvData.nome || 'Nome não carregado';
-            typeText(document.getElementById('roleTitle'), cvData.cargo || 'Cargo não carregado');
-            document.getElementById('profileSummary').textContent = cvData.perfil_resumo || 'Perfil não carregado';
+            selectProfile(document.getElementById('profileSelect').value);
 
             // Contatos
             if (cvData.contatos) {
