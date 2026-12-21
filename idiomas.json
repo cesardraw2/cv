@@ -1,0 +1,357 @@
+{
+  "pt-BR": {
+    "ui": {
+      "language": "Idioma",
+      "automatic": "Automático",
+      "profile": "Versão do currículo",
+      "architect": "Arquiteto de Soluções",
+      "developer": "Desenvolvedor Fullstack Sênior",
+      "print": "📄 Exportar PDF",
+      "darkMode": "🌙 Modo Escuro",
+      "lightMode": "☀️ Modo Claro",
+      "contacts": "📋 Contatos",
+      "email": "Email",
+      "phone": "Telefone",
+      "location": "Localização",
+      "linkedin": "LinkedIn",
+      "experiences": "Experiência Profissional",
+      "skills": "HABILIDADES",
+      "certifications": "CERTIFICAÇÕES",
+      "education": "FORMAÇÃO ACADÊMICA",
+      "languages": "IDIOMAS",
+      "strengths": "PONTOS FORTES",
+      "additional": "INFORMAÇÕES ADICIONAIS",
+      "operationalFocus": "Foco Operacional",
+      "archive": "HISTÓRICO ARQUIVADO (EXPANDIDO)",
+      "stack": "Stack",
+      "nationality": "Nacionalidade",
+      "primaryLanguage": "Idioma Principal",
+      "generated": "Generated: May 2026 • State: Validated"
+    },
+    "data": {
+      "experiencias": [
+        { "periodo": "03/2025 - ATUAL" }
+      ]
+    }
+  },
+  "es": {
+    "ui": {
+      "language": "Idioma",
+      "automatic": "Automático",
+      "profile": "Versión del currículum",
+      "architect": "Arquitecto de Soluciones",
+      "developer": "Desarrollador Fullstack Sénior",
+      "print": "📄 Exportar PDF",
+      "darkMode": "🌙 Modo oscuro",
+      "lightMode": "☀️ Modo claro",
+      "contacts": "📋 Contacto",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "location": "Ubicación",
+      "linkedin": "LinkedIn",
+      "experiences": "Experiencia profesional",
+      "skills": "HABILIDADES",
+      "certifications": "CERTIFICACIONES",
+      "education": "FORMACIÓN ACADÉMICA",
+      "languages": "IDIOMAS",
+      "strengths": "FORTALEZAS",
+      "additional": "INFORMACIÓN ADICIONAL",
+      "operationalFocus": "Enfoque operativo",
+      "archive": "EXPERIENCIA ANTERIOR (DETALLADA)",
+      "stack": "Tecnologías",
+      "nationality": "Nacionalidad",
+      "primaryLanguage": "Idioma principal",
+      "generated": "Generado: mayo de 2026 • Estado: Validado"
+    },
+    "data": {
+      "perfis": {
+        "arquiteto_solucoes": {
+          "document_title": "Cesar Draw - Arquitecto de Soluciones e IA",
+          "badge": "ARQUITECTO DE SOLUCIONES • ACTIVO",
+          "cargo": "Arquitecto de Soluciones | Agentes de IA, LLMs e Integraciones (Java · Python · TypeScript)",
+          "perfil_resumo": "Arquitecto de Soluciones con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios), con JPA/Hibernate, Redis y pruebas unitarias y de integración. También tengo experiencia con Angular y desarrollo de Agentic UI. Actualmente enfocado en agentes de IA en producción: integración con LLMs mediante API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestación con LangChain y n8n, flujos human-in-the-loop, Agentic UI con Angular y observabilidad con OpenTelemetry. Uso diario de herramientas de IA para el desarrollo (Claude, Codex, OpenCode, Antigravity) y práctica de Clean Code, patrones de diseño y desarrollo guiado por BDD."
+        },
+        "desenvolvedor_senior": {
+          "document_title": "Cesar Draw - Desarrollador Fullstack Sénior",
+          "badge": "DESARROLLADOR FULLSTACK • ACTIVO",
+          "cargo": "Desarrollador Fullstack Sénior | Agentes de IA, LLMs e Integraciones (Java · Python · TypeScript)",
+          "perfil_resumo": "Desarrollador Fullstack Sénior con casi 20 años de experiencia en Java, Python, TypeScript y PHP, desarrollando APIs REST, integraciones y sistemas de misión crítica para grandes bancos y organismos públicos (CAIXA, SICOOB, ministerios), con JPA/Hibernate, Redis y pruebas unitarias y de integración. También tengo experiencia con Angular y desarrollo de Agentic UI. Actualmente enfocado en agentes de IA en producción: integración con LLMs mediante API, tool/function calling, servidores MCP (Model Context Protocol), RAG, orquestación con LangChain y n8n, flujos human-in-the-loop, Agentic UI con Angular y observabilidad con OpenTelemetry. Uso diario de herramientas de IA para el desarrollo (Claude, Codex, OpenCode, Antigravity) y práctica de Clean Code, patrones de diseño y desarrollo guiado por BDD."
+        }
+      },
+      "secoes_titulo": {
+        "experiencias": "Experiencia profesional",
+        "arquivados_header": "Experiencia anterior en ingeniería de software",
+        "competencias": "Competencias técnicas",
+        "credenciais": "Certificaciones",
+        "academico": "Formación académica",
+        "sistema": "Información adicional"
+      },
+      "experiencias": [
+        {
+          "periodo": "03/2025 - ACTUALIDAD",
+          "cargo_ocupado": "Arquitecto de Soluciones de IA y Líder Técnico de Ingeniería",
+          "tag_tech": "Agentes de IA, LLMs (APIs y locales con Ollama), Tool/Function Calling, servidores MCP, RAG, LangChain, n8n Enterprise, OpenTelemetry, Agentic UI (Angular), TypeScript, Python, APIs REST, Docker e integración con ERP/CRM (Magento).",
+          "descricao": "Desarrollo de agentes de IA que atienden a usuarios y ejecutan tareas de forma autónoma, integrados con sistemas empresariales de clientes (ERP, CRM, Magento), mediante llamadas a APIs de modelos, tool calling y tratamiento estructurado de respuestas. Desarrollo de Jarvis, un ecosistema propio de agentes con un servidor MCP que expone herramientas para consultar y actualizar datos (scrumboard, ejecución de comandos y gestión segura de secretos), RAG de skills/agentes con clasificación y flujos con aprobación humana (HITL). Instrumentación de los flujos con OpenTelemetry mediante decorators/AOP para observar los agentes, y generación de código y pruebas a partir de BDD, DMN y BPMN. Liderazgo técnico, revisión de código y decisiones de arquitectura."
+        },
+        {
+          "cargo_ocupado": "Especialista en Desarrollo de Sistemas",
+          "tag_tech": "Java, JPA/Hibernate, APIs REST, pruebas unitarias y de integración, Angular 14+, PHP, Docker, Ansible, modelado BPMN, procesos ETL y sistemas de misión crítica.",
+          "descricao": "Desarrollo y especificación técnica de sistemas de misión crítica en el ecosistema Java, con front-end Angular 14+, para una cooperativa financiera en un entorno de alta confiabilidad. Procesos estructurados en BPMN y entregas en ciclos ágiles hasta producción."
+        },
+        {
+          "empresa": "Consultoría en Soluciones",
+          "cargo_ocupado": "Arquitecto de Soluciones Independiente",
+          "tag_tech": "Integración de sistemas, APIs REST, microservicios, infraestructura en la nube y Docker.",
+          "descricao": "Consultoría en integración de sistemas heredados mediante APIs y microservicios, e infraestructura segura en la nube para optimizar grandes ecosistemas empresariales."
+        },
+        {
+          "cargo_ocupado": "Arquitecto de Soluciones Sénior",
+          "tag_tech": "Java, JPA/Hibernate, pruebas unitarias y de integración, PHP, sistemas SINEB y SIGPD, DevOps y cumplimiento normativo.",
+          "descricao": "Responsable de la gobernanza técnica, el cumplimiento normativo y la arquitectura de sistemas bancarios estratégicos de Caixa Econômica Federal, apoyando decisiones técnicas y la evolución segura de aplicaciones en producción."
+        },
+        {
+          "cargo_ocupado": "Arquitecto de Soluciones Sénior",
+          "tag_tech": "Java, JPA/Hibernate, APIs REST, pruebas unitarias y de integración, API Gateway, OpenAPI/Swagger, Docker, Ansible y microservicios.",
+          "descricao": "Implementación de una capa API Gateway con contratos OpenAPI/Swagger, garantizando integridad transaccional, estandarización y versionado de APIs, además de una orquestación eficiente de microservicios."
+        }
+      ],
+      "arquivados": [
+        {
+          "info": "Arquitecto de Sistemas (2018 - 2019)",
+          "stack": "Java, JPA/Hibernate, Python, PHP, TypeScript, Node, Angular, PostgreSQL, MongoDB, pruebas unitarias y de integración, ShellScript y DevOps.",
+          "desc": "Diseño de soluciones e integraciones corporativas con organismos federales y distritales de gran escala, incluidos BRB, SEI do GDF, IBAMA y MMA."
+        },
+        {
+          "info": "Desarrollador Sénior / DevOps (2014 - 2018)",
+          "stack": "Java, JPA/Hibernate, PHP, Redis, TypeScript, Node, Angular, SQL Server, Oracle, pruebas unitarias y de integración, Docker y ShellScript.",
+          "desc": "Mantenimiento, evolución y automatización de 29 sistemas simultáneos para ministerios federales (MS, MTur, MDIC y MCTIC), basados en buses de integración. En el Ministerio de Turismo, uso de Redis para caché en aplicaciones PHP."
+        },
+        {
+          "info": "Desarrollador Sénior (2012 - 2014)",
+          "stack": "Java, JPA/Hibernate, Redis, PHP, JavaScript, AngularJS, Flex, SQL Server, Oracle, Pentaho ETL y pruebas unitarias y de integración.",
+          "desc": "Modelado de datos y migración crítica de la red social de SES/DF de SQL Server a Oracle con Pentaho ETL. Uso de Redis en aplicaciones Java + Flex."
+        },
+        {
+          "info": "Desarrollador Sénior (2007 - 2012)",
+          "stack": "PHP, PostgreSQL, JavaScript y ActionScript (Flash / Flex / Adobe Air).",
+          "desc": "Desarrollo de software transaccional web y autónomo para MEC, FNDE, INSS y DATAPREV."
+        },
+        {
+          "info": "Gerente de Desarrollo / Proyectos (2006 - 2007)",
+          "stack": "Gestión del alcance y liderazgo.",
+          "desc": "Liderazgo de equipos multidisciplinarios y control de entregas de sistemas corporativos."
+        }
+      ],
+      "competencias": [
+        "JAVA / SPRING BOOT",
+        "JPA / HIBERNATE",
+        "PYTHON / TYPESCRIPT / NODE",
+        "APIs REST (VERSIONADO, OPENAPI)",
+        "PRUEBAS UNITARIAS Y DE INTEGRACIÓN",
+        "AGENTES DE IA / LLMs",
+        "TOOL / FUNCTION CALLING",
+        "MCP (MODEL CONTEXT PROTOCOL)",
+        "RAG / INGENIERÍA DE CONTEXTO",
+        "LANGCHAIN / n8n / OLLAMA",
+        "AGENTIC UI (ANGULAR)",
+        "HUMAN-IN-THE-LOOP (HITL)",
+        "OBSERVABILIDAD (OPENTELEMETRY)",
+        "POSTGRESQL / ORACLE / SQL SERVER",
+        "REDIS / MONGODB (NoSQL)",
+        "DOCKER / ANSIBLE",
+        "CLEAN CODE / PATRONES DE DISEÑO",
+        "BDD / BPMN / DMN",
+        "GIT / REVISIÓN DE CÓDIGO / SCRUM",
+        "IA EN DESARROLLO (CLAUDE, CODEX, OPENCODE, ANTIGRAVITY)"
+      ],
+      "credenciais": [
+        { "nome": "Zend Certified Engineer" },
+        { "nome": "Gestión de Proyectos Ágiles" },
+        { "nome": "Modelado de Procesos de Negocio (BPMN)" },
+        { "nome": "Levantamiento y Especificación de Requisitos" }
+      ],
+      "academico": [
+        { "curso": "Análisis y Desarrollo de Sistemas" },
+        { "curso": "Desarrollo de Juegos Digitales" }
+      ],
+      "idiomas": [
+        { "nome": "Portugués", "nivel": "Nativo" },
+        { "nome": "Inglés", "nivel": "Intermedio / Técnico" },
+        { "nome": "Español", "nivel": "Básico / Técnico" }
+      ],
+      "pontos_fortes": [
+        "Autonomía",
+        "Comunicación con equipos multidisciplinarios",
+        "Entregas rápidas en entornos dinámicos",
+        "Innovación"
+      ],
+      "contatos": {
+        "modalidade": "Remoto"
+      },
+      "sistema": {
+        "nacionalidade": "Brasileña",
+        "idioma_principal": "Portugués (Nativo)"
+      }
+    }
+  },
+  "en-US": {
+    "ui": {
+      "language": "Language",
+      "automatic": "Automatic",
+      "profile": "Resume version",
+      "architect": "Solutions Architect",
+      "developer": "Senior Full-Stack Developer",
+      "print": "📄 Export PDF",
+      "darkMode": "🌙 Dark Mode",
+      "lightMode": "☀️ Light Mode",
+      "contacts": "📋 Contact",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "linkedin": "LinkedIn",
+      "experiences": "Professional Experience",
+      "skills": "SKILLS",
+      "certifications": "CERTIFICATIONS",
+      "education": "EDUCATION",
+      "languages": "LANGUAGES",
+      "strengths": "STRENGTHS",
+      "additional": "ADDITIONAL INFORMATION",
+      "operationalFocus": "Focus",
+      "archive": "EARLIER SOFTWARE ENGINEERING EXPERIENCE",
+      "stack": "Tech stack",
+      "nationality": "Nationality",
+      "primaryLanguage": "Primary language",
+      "generated": "Generated: May 2026 • Status: Validated"
+    },
+    "data": {
+      "perfis": {
+        "arquiteto_solucoes": {
+          "document_title": "Cesar Draw - Solutions Architect & AI",
+          "badge": "SOLUTIONS ARCHITECT • ACTIVE",
+          "cargo": "Solutions Architect | AI Agents, LLMs & Integrations (Java · Python · TypeScript)",
+          "perfil_resumo": "Solutions Architect with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries), using JPA/Hibernate, Redis, and unit and integration testing. I also have experience with Angular and Agentic UI development. Currently focused on production AI agents: LLM API integration, tool/function calling, MCP (Model Context Protocol) servers, RAG, agent orchestration with LangChain and n8n, human-in-the-loop workflows, Agentic UI with Angular, and OpenTelemetry observability. Daily use of AI development tools (Claude, Codex, OpenCode, Antigravity) and a commitment to Clean Code, design patterns, and BDD-driven development."
+        },
+        "desenvolvedor_senior": {
+          "document_title": "Cesar Draw - Senior Full-Stack Developer",
+          "badge": "FULL-STACK DEVELOPER • ACTIVE",
+          "cargo": "Senior Full-Stack Developer | AI Agents, LLMs & Integrations (Java · Python · TypeScript)",
+          "perfil_resumo": "Senior Full-Stack Developer with nearly 20 years of experience in Java, Python, TypeScript, and PHP, building REST APIs, integrations, and mission-critical systems for major banks and public agencies (CAIXA, SICOOB, ministries), using JPA/Hibernate, Redis, and unit and integration testing. I also have experience with Angular and Agentic UI development. Currently focused on production AI agents: LLM API integration, tool/function calling, MCP (Model Context Protocol) servers, RAG, agent orchestration with LangChain and n8n, human-in-the-loop workflows, Agentic UI with Angular, and OpenTelemetry observability. Daily use of AI development tools (Claude, Codex, OpenCode, Antigravity) and a commitment to Clean Code, design patterns, and BDD-driven development."
+        }
+      },
+      "secoes_titulo": {
+        "experiencias": "Professional Experience",
+        "arquivados_header": "Earlier Software Engineering Experience",
+        "competencias": "Technical Skills",
+        "credenciais": "Certifications",
+        "academico": "Education",
+        "sistema": "Additional Information"
+      },
+      "experiencias": [
+        {
+          "periodo": "03/2025 - PRESENT",
+          "cargo_ocupado": "AI Solutions Architect & Engineering Technical Lead",
+          "tag_tech": "AI agents, LLMs (APIs and local models with Ollama), tool/function calling, MCP servers, RAG, LangChain, n8n Enterprise, OpenTelemetry, Agentic UI (Angular), TypeScript, Python, REST APIs, Docker, and ERP/CRM integration (Magento).",
+          "descricao": "Built AI agents that serve users and autonomously perform tasks, integrated with enterprise client systems (ERPs, CRMs, Magento) through model API calls, tool calling, and structured response handling. Developed Jarvis, a proprietary agent ecosystem with an MCP server exposing tools to query and update data (scrum board, command execution, and secure secret management), skills/agent RAG with ranking, and human-approval workflows (HITL). Instrumented workflows with OpenTelemetry via decorators/AOP for agent observability, and generated code and tests from BDD, DMN, and BPMN. Provided technical leadership, code reviews, and architecture decisions."
+        },
+        {
+          "cargo_ocupado": "Systems Development Specialist",
+          "tag_tech": "Java, JPA/Hibernate, REST APIs, unit and integration testing, Angular 14+, PHP, Docker, Ansible, BPMN modeling, ETL processes, and mission-critical systems.",
+          "descricao": "Developed and technically specified mission-critical Java systems with an Angular 14+ front end for a financial cooperative in a high-reliability environment. Worked with BPMN-structured processes and agile delivery cycles through production."
+        },
+        {
+          "empresa": "Solutions Consulting",
+          "cargo_ocupado": "Independent Solutions Architect",
+          "tag_tech": "Systems integration, REST APIs, microservices, cloud infrastructure, and Docker.",
+          "descricao": "Consulted on integrating legacy systems through APIs and microservices, and on secure cloud infrastructure to optimize large enterprise ecosystems."
+        },
+        {
+          "cargo_ocupado": "Senior Solutions Architect",
+          "tag_tech": "Java, JPA/Hibernate, unit and integration testing, PHP, SINEB and SIGPD systems, DevOps, and regulatory compliance.",
+          "descricao": "Led technical governance, compliance, and architecture for Caixa Econômica Federal's strategic banking systems, supporting technical decisions and the secure evolution of production applications."
+        },
+        {
+          "cargo_ocupado": "Senior Solutions Architect",
+          "tag_tech": "Java, JPA/Hibernate, REST APIs, unit and integration testing, API Gateway, OpenAPI/Swagger, Docker, Ansible, and microservices.",
+          "descricao": "Implemented an API Gateway layer with OpenAPI/Swagger contracts, ensuring transactional integrity, API standardization and versioning, and efficient microservice orchestration."
+        }
+      ],
+      "arquivados": [
+        {
+          "info": "Systems Architect (2018 - 2019)",
+          "stack": "Java, JPA/Hibernate, Python, PHP, TypeScript, Node, Angular, PostgreSQL, MongoDB, unit and integration testing, ShellScript, and DevOps.",
+          "desc": "Designed enterprise solutions and integrations for large federal and district agencies, including BRB, SEI do GDF, IBAMA, and MMA."
+        },
+        {
+          "info": "Senior Developer / DevOps (2014 - 2018)",
+          "stack": "Java, JPA/Hibernate, PHP, Redis, TypeScript, Node, Angular, SQL Server, Oracle, unit and integration testing, Docker, and ShellScript.",
+          "desc": "Maintained, enhanced, and automated 29 concurrent systems for federal ministries (MS, MTur, MDIC, and MCTIC) based on integration buses. Used Redis for caching in PHP applications at the Ministry of Tourism."
+        },
+        {
+          "info": "Senior Developer (2012 - 2014)",
+          "stack": "Java, JPA/Hibernate, Redis, PHP, JavaScript, AngularJS, Flex, SQL Server, Oracle, Pentaho ETL, and unit and integration testing.",
+          "desc": "Modeled data and led a critical migration of the SES/DF social network from SQL Server to Oracle using Pentaho ETL. Used Redis in Java + Flex applications."
+        },
+        {
+          "info": "Senior Developer (2007 - 2012)",
+          "stack": "PHP, PostgreSQL, JavaScript, and ActionScript (Flash / Flex / Adobe Air).",
+          "desc": "Developed transactional web and standalone software for MEC, FNDE, INSS, and DATAPREV."
+        },
+        {
+          "info": "Development / Project Manager (2006 - 2007)",
+          "stack": "Scope management and leadership.",
+          "desc": "Led multidisciplinary teams and managed delivery of enterprise systems."
+        }
+      ],
+      "competencias": [
+        "JAVA / SPRING BOOT",
+        "JPA / HIBERNATE",
+        "PYTHON / TYPESCRIPT / NODE",
+        "REST APIs (VERSIONING, OPENAPI)",
+        "UNIT AND INTEGRATION TESTING",
+        "AI AGENTS / LLMs",
+        "TOOL / FUNCTION CALLING",
+        "MCP (MODEL CONTEXT PROTOCOL)",
+        "RAG / CONTEXT ENGINEERING",
+        "LANGCHAIN / n8n / OLLAMA",
+        "AGENTIC UI (ANGULAR)",
+        "HUMAN-IN-THE-LOOP (HITL)",
+        "OBSERVABILITY (OPENTELEMETRY)",
+        "POSTGRESQL / ORACLE / SQL SERVER",
+        "REDIS / MONGODB (NoSQL)",
+        "DOCKER / ANSIBLE",
+        "CLEAN CODE / DESIGN PATTERNS",
+        "BDD / BPMN / DMN",
+        "GIT / CODE REVIEW / SCRUM",
+        "AI FOR DEVELOPMENT (CLAUDE, CODEX, OPENCODE, ANTIGRAVITY)"
+      ],
+      "credenciais": [
+        { "nome": "Zend Certified Engineer" },
+        { "nome": "Agile Project Management" },
+        { "nome": "Business Process Modeling (BPMN)" },
+        { "nome": "Requirements Elicitation and Specification" }
+      ],
+      "academico": [
+        { "curso": "Systems Analysis and Development" },
+        { "curso": "Digital Game Development" }
+      ],
+      "idiomas": [
+        { "nome": "Portuguese", "nivel": "Native" },
+        { "nome": "English", "nivel": "Intermediate / Technical" },
+        { "nome": "Spanish", "nivel": "Basic / Technical" }
+      ],
+      "pontos_fortes": [
+        "Autonomy",
+        "Communication with multidisciplinary teams",
+        "Fast delivery in dynamic environments",
+        "Innovation"
+      ],
+      "contatos": {
+        "modalidade": "Remote"
+      },
+      "sistema": {
+        "nacionalidade": "Brazilian",
+        "idioma_principal": "Portuguese (Native)"
+      }
+    }
+  }
+}

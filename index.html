@@ -166,15 +166,24 @@
         <button id="themeBtn" onclick="toggleTheme()" class="text-xs font-semibold px-4 py-2 rounded-xl border transition-all duration-300 cursor-pointer theme-btn">
             <span id="themeLabel">🌙 Modo Escuro</span>
         </button>
+        <label for="languageSelect" class="flex items-center gap-2 text-xs font-semibold">
+            <span id="languageLabel">Idioma</span>
+            <select id="languageSelect" onchange="setLanguage(this.value)" class="rounded-xl border border-emerald-500/40 bg-slate-800 px-3 py-2 text-white">
+                <option value="auto">Automático</option>
+                <option value="pt-BR">Português (Brasil)</option>
+                <option value="es">Español</option>
+                <option value="en-US">English (US)</option>
+            </select>
+        </label>
         <label for="profileSelect" class="flex items-center gap-2 text-xs font-semibold">
-            Versão do currículo:
+            <span id="profileLabel">Versão do currículo</span>
             <select id="profileSelect" onchange="selectProfile(this.value)" class="rounded-xl border border-emerald-500/40 bg-slate-800 px-3 py-2 text-white">
                 <option value="arquiteto_solucoes">Arquiteto de Soluções</option>
                 <option value="desenvolvedor_senior">Desenvolvedor Fullstack Sênior</option>
             </select>
         </label>
         <button onclick="window.print()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-4 py-2 rounded-xl shadow-md transition-all duration-300 flex items-center gap-2">
-            <span>📄 Exportar PDF</span>
+            <span id="printLabel">📄 Exportar PDF</span>
         </button>
     </div>
 
@@ -203,11 +212,11 @@
                 </div>
                 
                 <div class="tech-box tech-code text-xs space-y-2 p-4 rounded-xl border w-full lg:w-auto lg:min-w-[280px] shrink-0 shadow-inner transition-all">
-                    <p class="text-slate-500 font-bold uppercase tracking-wider mb-2 border-b border-slate-700/40 pb-1 no-print">📋 Contatos</p>
-                    <p><span class="text-emerald-500 font-semibold">📧 Email:</span> <a id="email" href="mailto:cesardraw@gmail.com" class="hover:text-emerald-400 transition-colors">Carregando...</a></p>
-                    <p><span class="text-emerald-500 font-semibold">📱 Telefone:</span> <span id="phone">Carregando...</span></p>
-                    <p><span class="text-emerald-500 font-semibold">🌐 Localização:</span> <span id="modality">Carregando...</span></p>
-                    <p><span class="text-emerald-500 font-semibold">🔗 LinkedIn:</span> <a id="linkedin" href="#" target="_blank" class="text-muted hover:text-emerald-400 transition-colors">Carregando...</a></p>
+                    <p id="contactsTitle" class="text-slate-500 font-bold uppercase tracking-wider mb-2 border-b border-slate-700/40 pb-1 no-print">📋 Contatos</p>
+                    <p><span class="text-emerald-500 font-semibold">📧 <span id="emailLabel">Email</span>:</span> <a id="email" href="mailto:cesardraw@gmail.com" class="hover:text-emerald-400 transition-colors">Carregando...</a></p>
+                    <p><span class="text-emerald-500 font-semibold">📱 <span id="phoneLabel">Telefone</span>:</span> <span id="phone">Carregando...</span></p>
+                    <p><span class="text-emerald-500 font-semibold">🌐 <span id="locationLabel">Localização</span>:</span> <span id="modality">Carregando...</span></p>
+                    <p><span class="text-emerald-500 font-semibold">🔗 <span id="linkedinLabel">LinkedIn</span>:</span> <a id="linkedin" href="#" target="_blank" class="text-muted hover:text-emerald-400 transition-colors">Carregando...</a></p>
                 </div>
             </div>
         </header>
@@ -235,7 +244,7 @@
                 
                 <section>
                     <h2 class="text-xs font-bold text-emerald-400 font-mono uppercase tracking-widest border-b pb-2 mb-3 sec-title border-slate-700/40 transition-colors">
-                        🎯 HABILIDADES
+                        🎯 <span id="skillsTitle">HABILIDADES</span>
                     </h2>
                     <div class="flex flex-wrap gap-1.5" id="skillsContainer">
                         <!-- Skills carregadas dinamicamente -->
@@ -244,7 +253,7 @@
 
                 <section>
                     <h2 class="text-xs font-bold text-emerald-400 font-mono uppercase tracking-widest border-b pb-2 mb-3 sec-title border-slate-700/40 transition-colors">
-                        🏆 CERTIFICAÇÕES
+                        🏆 <span id="certificationsTitle">CERTIFICAÇÕES</span>
                     </h2>
                     <div class="space-y-2 text-xs" id="certificationsContainer">
                         <!-- Certificações carregadas dinamicamente -->
@@ -253,7 +262,7 @@
 
                 <section>
                     <h2 class="text-xs font-bold text-emerald-400 font-mono uppercase tracking-widest border-b pb-2 mb-3 sec-title border-slate-700/40 transition-colors">
-                        🎓 FORMAÇÃO ACADÊMICA
+                        🎓 <span id="educationTitle">FORMAÇÃO ACADÊMICA</span>
                     </h2>
                     <div class="space-y-3 text-xs" id="educationContainer">
                         <!-- Formação carregada dinamicamente -->
@@ -262,7 +271,7 @@
 
                 <section>
                     <h2 class="text-xs font-bold text-emerald-400 font-mono uppercase tracking-widest border-b pb-2 mb-3 sec-title border-slate-700/40 transition-colors">
-                        🗣️ IDIOMAS
+                        🗣️ <span id="languagesTitle">IDIOMAS</span>
                     </h2>
                     <div class="space-y-2 text-xs" id="languagesContainer">
                         <!-- Idiomas carregados dinamicamente -->
@@ -271,7 +280,7 @@
 
                 <section>
                     <h2 class="text-xs font-bold text-emerald-400 font-mono uppercase tracking-widest border-b pb-2 mb-3 sec-title border-slate-700/40 transition-colors">
-                        ⭐ PONTOS FORTES
+                        ⭐ <span id="strengthsTitle">PONTOS FORTES</span>
                     </h2>
                     <div class="space-y-1.5 text-xs" id="strengthsContainer">
                         <!-- Pontos fortes carregados dinamicamente -->
@@ -280,7 +289,7 @@
 
                 <section>
                     <h2 class="text-xs font-bold text-emerald-400 font-mono uppercase tracking-widest border-b pb-2 mb-3 sec-title border-slate-700/40 transition-colors">
-                        ℹ️ INFORMAÇÕES ADICIONAIS
+                        ℹ️ <span id="additionalTitle">INFORMAÇÕES ADICIONAIS</span>
                     </h2>
                     <ul class="text-[11px] space-y-1.5 sys-info-list text-muted transition-colors" id="additionalInfoContainer">
                         <!-- Informações carregadas dinamicamente -->
@@ -290,24 +299,104 @@
             </aside>
         </div>
 
-        <footer class="tech-code text-[10px] text-center py-3 bg-slate-950/20 border-t border-slate-800/40 text-slate-500 transition-all duration-300">
+        <footer id="footerText" class="tech-code text-[10px] text-center py-3 bg-slate-950/20 border-t border-slate-800/40 text-slate-500 transition-all duration-300">
             Generated: May 2026 • State: Validated
         </footer>
     </div>
 
     <script>
-        // Variável global para armazenar dados
+        // Dados originais e conteúdo localizado ativo
         let cvData = {};
+        let translations = {};
+        let activeData = {};
+        let activeLocale = 'pt-BR';
+        let activeUi = null;
+        const supportedLocales = ['pt-BR', 'es', 'en-US'];
 
-        // Carregar dados do JSON
+        function detectLocale() {
+            const preferences = navigator.languages?.length ? navigator.languages : [navigator.language];
+            for (const preference of preferences) {
+                const language = preference.toLowerCase();
+                if (language.startsWith('pt')) return 'pt-BR';
+                if (language.startsWith('es')) return 'es';
+                if (language.startsWith('en')) return 'en-US';
+            }
+            return 'pt-BR';
+        }
+
+        function mergeLocalizedData(source, localized) {
+            if (Array.isArray(source)) {
+                return source.map((item, index) => mergeLocalizedData(item, localized?.[index]));
+            }
+            if (source && typeof source === 'object') {
+                return Object.fromEntries(
+                    Object.entries(source).map(([key, value]) => [
+                        key,
+                        mergeLocalizedData(value, localized?.[key])
+                    ])
+                );
+            }
+            return localized ?? source;
+        }
+
         async function loadCVData() {
             try {
-                const response = await fetch('./dados.json');
-                cvData = await response.json();
-                populatePage();
+                const [cvResponse, translationsResponse] = await Promise.all([
+                    fetch('./dados.json'),
+                    fetch('./idiomas.json')
+                ]);
+                if (!cvResponse.ok || !translationsResponse.ok) {
+                    throw new Error(`Falha ao carregar os dados do currículo (${cvResponse.status}, ${translationsResponse.status})`);
+                }
+                [cvData, translations] = await Promise.all([
+                    cvResponse.json(),
+                    translationsResponse.json()
+                ]);
+                const savedLocale = localStorage.getItem('cv-language');
+                const preference = savedLocale === 'auto' || supportedLocales.includes(savedLocale)
+                    ? savedLocale
+                    : 'auto';
+                document.getElementById('languageSelect').value = preference;
+                setLanguage(preference, false);
             } catch (error) {
                 console.error('Erro ao carregar dados:', error);
             }
+        }
+
+        function setLanguage(preference, persist = true) {
+            if (preference !== 'auto' && !supportedLocales.includes(preference)) {
+                throw new Error(`Idioma não suportado: ${preference}`);
+            }
+            if (persist) localStorage.setItem('cv-language', preference);
+            activeLocale = preference === 'auto' ? detectLocale() : preference;
+            activeUi = translations[activeLocale].ui;
+            activeData = mergeLocalizedData(cvData, translations[activeLocale].data);
+            document.documentElement.lang = activeLocale;
+            renderStaticText();
+            populatePage();
+        }
+
+        function renderStaticText() {
+            const ui = activeUi;
+            document.getElementById('languageLabel').textContent = ui.language;
+            document.querySelector('#languageSelect option[value="auto"]').textContent = ui.automatic;
+            document.getElementById('profileLabel').textContent = ui.profile;
+            document.querySelector('#profileSelect option[value="arquiteto_solucoes"]').textContent = ui.architect;
+            document.querySelector('#profileSelect option[value="desenvolvedor_senior"]').textContent = ui.developer;
+            document.getElementById('printLabel').textContent = ui.print;
+            document.getElementById('contactsTitle').textContent = ui.contacts;
+            document.getElementById('emailLabel').textContent = ui.email;
+            document.getElementById('phoneLabel').textContent = ui.phone;
+            document.getElementById('locationLabel').textContent = ui.location;
+            document.getElementById('linkedinLabel').textContent = ui.linkedin;
+            document.getElementById('skillsTitle').textContent = ui.skills;
+            document.getElementById('certificationsTitle').textContent = ui.certifications;
+            document.getElementById('educationTitle').textContent = ui.education;
+            document.getElementById('languagesTitle').textContent = ui.languages;
+            document.getElementById('strengthsTitle').textContent = ui.strengths;
+            document.getElementById('additionalTitle').textContent = ui.additional;
+            document.getElementById('footerText').textContent = ui.generated;
+            updateThemeButton();
         }
 
         // Efeito de digitação que respeita quebra de linha (substitui a animação CSS de width)
@@ -338,7 +427,7 @@
         }
 
         function selectProfile(profileId) {
-            const profile = cvData.perfis?.[profileId];
+            const profile = activeData.perfis?.[profileId];
             if (!profile) {
                 throw new Error(`Perfil de currículo não encontrado: ${profileId}`);
             }
@@ -352,22 +441,22 @@
         // Preencher página com dados
         function populatePage() {
             // Header
-            document.getElementById('fullName').textContent = cvData.nome || 'Nome não carregado';
+            document.getElementById('fullName').textContent = activeData.nome || 'Nome não carregado';
             selectProfile(document.getElementById('profileSelect').value);
 
             // Contatos
-            if (cvData.contatos) {
-                document.getElementById('email').href = `mailto:${cvData.contatos.email}`;
-                document.getElementById('email').textContent = cvData.contatos.email;
-                document.getElementById('phone').textContent = cvData.contatos.telefone;
-                document.getElementById('modality').textContent = cvData.contatos.modalidade;
-                document.getElementById('linkedin').href = cvData.contatos.linkedin_url;
-                document.getElementById('linkedin').textContent = cvData.contatos.linkedin_label;
+            if (activeData.contatos) {
+                document.getElementById('email').href = `mailto:${activeData.contatos.email}`;
+                document.getElementById('email').textContent = activeData.contatos.email;
+                document.getElementById('phone').textContent = activeData.contatos.telefone;
+                document.getElementById('modality').textContent = activeData.contatos.modalidade;
+                document.getElementById('linkedin').href = activeData.contatos.linkedin_url;
+                document.getElementById('linkedin').textContent = activeData.contatos.linkedin_label;
             }
 
             // Seções títulos
-            if (cvData.secoes_titulo) {
-                document.getElementById('expTitle').textContent = cvData.secoes_titulo.experiencias || 'EXPERIÊNCIA PROFISSIONAL';
+            if (activeData.secoes_titulo) {
+                document.getElementById('expTitle').textContent = activeData.secoes_titulo.experiencias;
             }
 
             // Experiências
@@ -397,8 +486,8 @@
             const container = document.getElementById('experiencesContainer');
             container.innerHTML = '';
 
-            if (cvData.experiencias) {
-                cvData.experiencias.forEach(exp => {
+            if (activeData.experiencias) {
+                activeData.experiencias.forEach(exp => {
                     const expHTML = `
                         <div class="relative pl-6 group page-break-inside-avoid">
                             <div class="absolute -left-[6.5px] top-1.5 w-3 h-3 rounded-full bg-slate-800 border border-slate-600 group-hover:bg-emerald-500 group-hover:border-emerald-400 transition-all duration-300 timeline-dot"></div>
@@ -408,7 +497,7 @@
                             </div>
                             <p class="text-xs font-semibold role-title mb-2">${exp.cargo_ocupado}</p>
                             <p class="stack-log text-[11px] mb-1.5 px-2 py-1 rounded border transition-all">
-                                <strong>Foco Operacional:</strong> ${exp.tag_tech}
+                                <strong>${activeUi.operationalFocus}:</strong> ${exp.tag_tech}
                             </p>
                             <p class="text-xs text-justify text-desc transition-colors">
                                 ${exp.descricao}
@@ -420,14 +509,14 @@
             }
 
             // Experiências arquivadas
-            if (cvData.arquivados && cvData.arquivados.length > 0) {
+            if (activeData.arquivados && activeData.arquivados.length > 0) {
                 const archiveHTML = `
                     <div class="log-box border rounded-xl p-5 space-y-4">
-                        <h4 class="tech-code text-xs text-emerald-500 tracking-wider font-bold mb-2">📚 HISTÓRICO ARQUIVADO (EXPANDIDO)</h4>
-                        ${cvData.arquivados.map(arch => `
+                        <h4 class="tech-code text-xs text-emerald-500 tracking-wider font-bold mb-2">📚 ${activeUi.archive}</h4>
+                        ${activeData.arquivados.map(arch => `
                             <div class="border-b border-slate-800/40 pb-3">
                                 <p class="font-bold sub-text">${arch.empresa} <span class="text-slate-500 font-normal">• ${arch.info}</span></p>
-                                <p class="text-xs mt-1 text-emerald-600/80"><strong>Stack:</strong> ${arch.stack}</p>
+                                <p class="text-xs mt-1 text-emerald-600/80"><strong>${activeUi.stack}:</strong> ${arch.stack}</p>
                                 <p class="text-xs mt-1 sub-desc leading-relaxed text-justify">${arch.desc}</p>
                             </div>
                         `).join('')}
@@ -442,8 +531,8 @@
             const container = document.getElementById('skillsContainer');
             container.innerHTML = '';
 
-            if (cvData.competencias) {
-                cvData.competencias.forEach(skill => {
+            if (activeData.competencias) {
+                activeData.competencias.forEach(skill => {
                     const skillHTML = `<span class="tag-tech text-[10px] tech-code px-2 py-0.5 border rounded transition-colors font-medium">${skill}</span>`;
                     container.innerHTML += skillHTML;
                 });
@@ -455,8 +544,8 @@
             const container = document.getElementById('certificationsContainer');
             container.innerHTML = '';
 
-            if (cvData.credenciais && cvData.credenciais.length > 0) {
-                cvData.credenciais.forEach(cert => {
+            if (activeData.credenciais && activeData.credenciais.length > 0) {
+                activeData.credenciais.forEach(cert => {
                     const certHTML = `
                         <div class="tag-tech p-2 border rounded transition-colors">
                             <p class="font-bold text-emerald-400 transition-colors">${cert.nome}</p>
@@ -473,8 +562,8 @@
             const container = document.getElementById('educationContainer');
             container.innerHTML = '';
 
-            if (cvData.academico && cvData.academico.length > 0) {
-                cvData.academico.forEach(edu => {
+            if (activeData.academico && activeData.academico.length > 0) {
+                activeData.academico.forEach(edu => {
                     const eduHTML = `
                         <div>
                             <p class="font-bold sub-text transition-colors">${edu.curso}</p>
@@ -491,8 +580,8 @@
             const container = document.getElementById('languagesContainer');
             container.innerHTML = '';
 
-            if (cvData.idiomas && cvData.idiomas.length > 0) {
-                cvData.idiomas.forEach(lang => {
+            if (activeData.idiomas && activeData.idiomas.length > 0) {
+                activeData.idiomas.forEach(lang => {
                     const langHTML = `
                         <div class="tag-tech p-2 border rounded transition-colors">
                             <p class="font-semibold transition-colors">${lang.nome}</p>
@@ -509,8 +598,8 @@
             const container = document.getElementById('strengthsContainer');
             container.innerHTML = '';
 
-            if (cvData.pontos_fortes && cvData.pontos_fortes.length > 0) {
-                cvData.pontos_fortes.forEach(strength => {
+            if (activeData.pontos_fortes && activeData.pontos_fortes.length > 0) {
+                activeData.pontos_fortes.forEach(strength => {
                     const strengthHTML = `
                         <div class="tag-tech px-2 py-1.5 border rounded transition-colors">
                             <p class="font-medium transition-colors">✓ ${strength}</p>
@@ -526,11 +615,11 @@
             const container = document.getElementById('additionalInfoContainer');
             container.innerHTML = '';
 
-            if (cvData.sistema) {
-                const info = cvData.sistema;
+            if (activeData.sistema) {
+                const info = activeData.sistema;
                 const infoItems = [
-                    { label: 'Nacionalidade', value: info.nacionalidade },
-                    { label: 'Idioma Principal', value: info.idioma_principal }
+                    { label: activeUi.nationality, value: info.nacionalidade },
+                    { label: activeUi.primaryLanguage, value: info.idioma_principal }
                 ];
 
                 infoItems.forEach(item => {
@@ -552,10 +641,11 @@
         // Atualizar label do botão
         function updateThemeButton() {
             const btn = document.getElementById('themeLabel');
+            if (!activeUi) return;
             if (document.body.classList.contains('light-mode')) {
-                btn.innerText = '☀️ Modo Claro';
+                btn.innerText = activeUi.lightMode;
             } else {
-                btn.innerText = '🌙 Modo Escuro';
+                btn.innerText = activeUi.darkMode;
             }
         }
 
