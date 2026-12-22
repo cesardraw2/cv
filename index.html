@@ -144,6 +144,8 @@
             .animate-typing { border-right: none !important; color: #059669 !important; font-size: 14pt !important; white-space: normal !important; }
             .animate-typing .type-caret { display: none !important; }
             .sec-title, h2 { color: #0f172a !important; border-bottom: 2px solid #cbd5e1 !important; margin-bottom: 15px !important; }
+            .sec-title { page-break-after: avoid !important; break-after: avoid-page !important; }
+            #experiencesContainer > :first-child { page-break-before: avoid !important; break-before: avoid-page !important; }
             h3, .comp-title { color: #0f172a !important; font-size: 12pt !important; }
             p, li, .text-desc, .head-desc { color: #334155 !important; font-size: 10pt !important; }
             .text-muted { color: #475569 !important; }
@@ -156,7 +158,7 @@
             .log-box { background: #f8fafc !important; border: 1px solid #cbd5e1 !important; }
             .log-box p { color: #334155 !important; }
             @page { margin: 1cm; size: A4 portrait; }
-            .page-break-inside-avoid { page-break-inside: avoid; }
+            .page-break-inside-avoid { page-break-inside: avoid; break-inside: avoid-page; }
         }
     </style>
 </head>
